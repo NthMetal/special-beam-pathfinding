@@ -3,6 +3,8 @@
 
 ![alt text](pathfinding_demo_GaiVU1VV33.gif)
 
+
+
 This repo includes a bevy based demo for a pathfinding strategy using the gpu. This is a somewhat niche pathfinding strategy because most pathfinding in games can use either A* Pathfinding (probably most games) or Flow Field Pathfinding (Vampire survivors).
 
 ## Pathfinding Algorithms
@@ -108,6 +110,25 @@ It's also probably not optimized, i'm not a gpu programming professional so I do
 
 The algorithm and most of the original code was developed without AI. It was originally made for a private project, and AI was used to essentially pull it out of that project, remove alot of stuff from my project that was integrated into the pathfinding. I also used it to create the egui controls at the top because I can't be assed to learn egui.
 No AI images/assets/art have been generated.
+
+## Examples
+
+
+
+https://github.com/user-attachments/assets/5cff9c24-aaf5-4d26-ae52-f8c6440b6cbf
+
+
+
+https://github.com/user-attachments/assets/16d399d8-cf28-4c5e-890b-f857929d4678
+
+
+
+https://github.com/user-attachments/assets/f7c06b12-1696-426e-9848-8beb0db39da6
+
+
+
+
+
 
 ## Todo
 * Clean up and comment the code properly. I don't wanna use AI to comment it because I feel like it just comments that aren't really useful half the time.
