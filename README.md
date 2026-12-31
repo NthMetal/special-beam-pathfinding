@@ -1,7 +1,7 @@
 
 # Special Beam Pathfinding
 
-
+![alt text](pathfinding_demo_GaiVU1VV33.gif)
 
 This repo includes a bevy based demo for a pathfinding strategy using the gpu. This is a somewhat niche pathfinding strategy because most pathfinding in games can use either A* Pathfinding (probably most games) or Flow Field Pathfinding (Vampire survivors).
 
