@@ -114,17 +114,24 @@ No AI images/assets/art have been generated.
 ## Examples
 
 
-
 https://github.com/user-attachments/assets/5cff9c24-aaf5-4d26-ae52-f8c6440b6cbf
+<p align="center">
+  <em>Example 1: The paths they attempt to follow.</em>
+</p>
 
-
+---
 
 https://github.com/user-attachments/assets/16d399d8-cf28-4c5e-890b-f857929d4678
+<p align="center">
+  <em>Example 2: Spawning ~1000 entities that pathfind to the player.</em>
+</p>
 
-
+---
 
 https://github.com/user-attachments/assets/f7c06b12-1696-426e-9848-8beb0db39da6
-
+<p align="center">
+  <em>Example 3: Spawning 1000 entities that walk around randomly and 1000 entities that fly around randomly.</em>
+</p>
 
 
 
