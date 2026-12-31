@@ -135,9 +135,12 @@ https://github.com/user-attachments/assets/f7c06b12-1696-426e-9848-8beb0db39da6
 </p>
 
 
+<img width="1771" height="1245" alt="image" src="https://github.com/user-attachments/assets/17af3a6f-6b30-42e6-a2d0-ebfb5c5efd8b" />
+<p align="center">
+  <em>Example 4: Renderdoc trace of it running on release build. Spawning 4000 yellow guys (they pick a random spot and pathfind to it). It shows 1017 entity paths being calculated in 783μs (on my 2070)</em>
+</p>
 
 
 
 ## Todo
 * Clean up and comment the code properly. I don't wanna use AI to comment it because I feel like it just comments that aren't really useful half the time.
-* EIther open a pr to fix https://github.com/idanarye/bevy-tnua/issues/133 or patch it here so the demo doesn't lag when things group up
